@@ -21,11 +21,11 @@ Blend is a pnpm + Turborepo monorepo. Product work is concentrated in `packages/
 
 The four Vite library entries map to package exports:
 
-| Export | Source | Built output |
-| --- | --- | --- |
-| `.` | `lib/main.ts` | `dist/main.js` |
-| `./node` | `lib/node.ts` | `dist/node.js` |
-| `./tokens` | `lib/token-engine.ts` | `dist/token-engine.js` |
+| Export            | Source                       | Built output            |
+| ----------------- | ---------------------------- | ----------------------- |
+| `.`               | `lib/main.ts`                | `dist/main.js`          |
+| `./node`          | `lib/node.ts`                | `dist/node.js`          |
+| `./tokens`        | `lib/token-engine.ts`        | `dist/token-engine.js`  |
 | `./tokens/server` | `lib/token-engine-server.ts` | `dist/tokens-server.js` |
 
 - Keep the `./tokens` source entry named `token-engine`; changing it can create a `dist/tokens.d.ts` collision and break consumer types.
