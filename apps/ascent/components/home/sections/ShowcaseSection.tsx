@@ -10,7 +10,6 @@ import { CardHolderBack } from '../../../icons/CardHolderBack'
 import { DocumentationCard } from '../../../icons/DocumentationCard'
 import { StorybookCard } from '../../../icons/StorybookCard'
 import { CodeCard } from '../../../icons/CodeCard'
-import { FigmaCard } from '../../../icons/FigmaCard'
 import { EXTERNAL_LINKS } from '@/lib/constants'
 
 gsap.registerPlugin(ScrollTrigger)
@@ -32,7 +31,7 @@ const CARDS = [
         finalOffset: -60,
         zIndex: 22,
         href: EXTERNAL_LINKS.storybook,
-        type: 'external',
+        type: 'internal',
     },
     {
         id: 'code',
@@ -41,15 +40,6 @@ const CARDS = [
         finalOffset: 60,
         zIndex: 23,
         href: EXTERNAL_LINKS.github,
-        type: 'external',
-    },
-    {
-        id: 'figma',
-        Component: FigmaCard,
-        rotate: 18,
-        finalOffset: 170,
-        zIndex: 24,
-        href: EXTERNAL_LINKS.figma,
         type: 'external',
     },
 ]

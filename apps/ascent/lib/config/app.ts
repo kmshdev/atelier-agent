@@ -5,9 +5,8 @@
 
 // Core application constants
 export const APP_CONFIG = {
-    name: 'Blend Design System',
-    description:
-        'Modern React component library and design system documentation',
+    name: 'WikiTales',
+    description: 'A design interface for creating and publishing documentation',
     url: process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000',
     version: '0.1.0',
 
@@ -21,22 +20,19 @@ export const APP_CONFIG = {
         'Tailwind CSS',
         'Next.js',
         'Documentation',
-        'Juspay',
-        'Blend',
+        'WikiTales',
     ] as string[],
 
     // Social and branding
     author: {
-        name: 'Juspay',
-        url: 'https://juspay.in',
-        twitter: '@juspay',
+        name: 'WikiTales',
+        url: 'https://github.com/kmshdev/atelier-agent',
     },
 
     // External links
     links: {
-        github: 'https://github.com/juspay/blend-design-system',
-        storybook: 'https://blend.juspay.design/storybook',
-        website: 'https://juspay.in',
+        github: 'https://github.com/kmshdev/atelier-agent',
+        storybook: '/storybook',
     },
 
     // Environment settings
@@ -124,7 +120,6 @@ export const METADATA_CONFIG = {
         title: APP_CONFIG.name,
         description: APP_CONFIG.description,
         images: ['/og-image.png'],
-        creator: APP_CONFIG.author.twitter,
     },
 
     // Robots

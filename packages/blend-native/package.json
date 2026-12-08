@@ -1,7 +1,7 @@
 {
     "name": "blend-native",
     "version": "0.0.2-beta.0",
-    "description": "React Native components for Blend Design System",
+    "description": "React Native components for the WikiTales documentation interface",
     "type": "module",
     "main": "./lib/commonjs/index.js",
     "types": "./lib/typescript/commonjs/index.d.ts",
@@ -93,20 +93,20 @@
     },
     "keywords": [
         "react-native",
-        "blend",
+        "wikitales",
         "design-system",
-        "juspay",
+        "documentation",
         "ui"
     ],
-    "author": "Juspay",
+    "author": "WikiTales contributors",
     "license": "MIT",
-    "homepage": "https://blend.juspay.design/",
+    "homepage": "https://github.com/kmshdev/atelier-agent",
     "repository": {
         "type": "git",
-        "url": "https://github.com/juspay/blend-design-system.git"
+        "url": "https://github.com/kmshdev/atelier-agent.git"
     },
     "bugs": {
-        "url": "https://github.com/juspay/blend-design-system/issues"
+        "url": "https://github.com/kmshdev/atelier-agent/issues"
     },
     "publishConfig": {
         "access": "public"

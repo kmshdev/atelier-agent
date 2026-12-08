@@ -2815,7 +2815,7 @@ export const componentTokens: ComponentTokenType = {
                     },
                 },
                 code: {
-                    fontFamily: "'JetBrains Mono'",
+                    fontFamily: 'monospace',
                     fontSize: '11px',
                     lineHeight: '1.5',
                     paddingTop: '4px',
@@ -2908,7 +2908,7 @@ export const componentTokens: ComponentTokenType = {
                     },
                 },
                 code: {
-                    fontFamily: "'JetBrains Mono'",
+                    fontFamily: 'monospace',
                     fontSize: '12px',
                     lineHeight: '1.6',
                     paddingTop: '4px',
@@ -10829,7 +10829,7 @@ export const darkComponentTokens: ComponentTokenType = {
                     },
                 },
                 code: {
-                    fontFamily: "'JetBrains Mono'",
+                    fontFamily: 'monospace',
                     fontSize: '11px',
                     lineHeight: '1.5',
                     paddingTop: '4px',
@@ -10922,7 +10922,7 @@ export const darkComponentTokens: ComponentTokenType = {
                     },
                 },
                 code: {
-                    fontFamily: "'JetBrains Mono'",
+                    fontFamily: 'monospace',
                     fontSize: '12px',
                     lineHeight: '1.6',
                     paddingTop: '4px',

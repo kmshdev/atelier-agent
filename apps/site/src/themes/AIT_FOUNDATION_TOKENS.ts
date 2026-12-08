@@ -36,10 +36,10 @@ const ALT_FOUNDATION_TOKENS: FoundationTokenType = {
     },
     font: {
         family: {
-            display: 'InterDisplay',
-            body: 'InterDisplay',
-            heading: 'InterDisplay',
-            mono: 'SF Mono',
+            display: 'Meridian',
+            body: 'Meridian',
+            heading: 'Meridian',
+            mono: 'monospace',
         },
         weight: {
             '100': 100,

@@ -28,37 +28,32 @@ export default function DescriptionSection() {
                     <BlueDot className="-bottom-0.75 -right-0.75 hidden lg:block" />
                     <div className="space-y-8">
                         <p className="text-[15px] text-foreground leading-relaxed">
-                            Some products are consumer-facing. Some are merchant
-                            tools. Others are deeply operational. They differ in
-                            brand, tone, and context but for users, they&apos;re
-                            part of one connected experience.
+                            Published documentation is part of the product
+                            experience. It helps readers find answers,
+                            understand concepts, and decide what to do next.
                         </p>
 
                         <p className="text-[15px] text-foreground leading-relaxed">
-                            Blend is built to adapt to the systems it lives
-                            within, shaping itself around existing patterns
-                            rather than forcing a new identity. It stays
-                            consistent where consistency matters, and flexible
-                            where expression is needed. What you build keeps its
-                            character. What users experience stays familiar.
-                            Blend doesn&apos;t ask to be noticed. It works
-                            quietly in the background, aligning with your system
-                            so the product, not the framework, takes focus.
+                            WikiTales brings content, reusable components,
+                            themes, navigation, and examples together so teams
+                            can shape documentation as a thoughtful interface,
+                            not just a collection of pages.
                         </p>
 
                         <div className="pt-2">
                             <p className="text-[15px] text-foreground leading-relaxed">
-                                This belief shaped the Blend Design System.
+                                Clear structure and familiar interactions help
+                                readers focus on the information they need.
                             </p>
                             <p className="text-[15px] text-foreground leading-relaxed">
-                                Read why we named it &ldquo;
+                                Learn more about{' '}
                                 <Link
-                                    href={ROUTES.blogWhyWeNamedItBlend}
+                                    href={ROUTES.blogWhyWikiTales}
                                     className="text-primary underline underline-offset-4 transition-colors"
                                 >
-                                    Blend
+                                    WikiTales
                                 </Link>
-                                &rdquo;.
+                                .
                             </p>
                         </div>
                     </div>

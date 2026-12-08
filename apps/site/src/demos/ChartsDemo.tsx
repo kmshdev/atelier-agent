@@ -46,7 +46,7 @@ import { Button } from '@juspay/blend-design-system'
 const LineBarDemo = () => {
     const lineBarData: NewNestedDataPoint[] = [
         {
-            name: 'Notifications sent to Juspay',
+            name: 'Notifications sent to WikiTales',
             data: {
                 Success: { primary: { label: 'Success', val: 1309681 } },
                 'Retry-Success': {

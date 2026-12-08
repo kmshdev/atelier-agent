@@ -10,21 +10,11 @@ const config: Config = {
     theme: {
         extend: {
             fontFamily: {
-                sans: [
-                    'InterDisplay',
-                    'var(--font-geist-sans)',
-                    'system-ui',
-                    'sans-serif',
-                ],
-                mono: [
-                    'var(--font-geist-mono)',
-                    'Menlo',
-                    'Monaco',
-                    'monospace',
-                ],
-                heading: ['var(--font-geist-sans)', 'system-ui', 'sans-serif'],
-                inter: ['var(--font-inter-display)', 'InterDisplay'],
-                manrope: ['var(--font-manrope)', 'sans-serif'],
+                sans: ['var(--font-meridian)', 'system-ui', 'sans-serif'],
+                mono: ['ui-monospace', 'Menlo', 'Monaco', 'monospace'],
+                heading: ['var(--font-meridian)', 'system-ui', 'sans-serif'],
+                inter: ['var(--font-meridian)', 'system-ui', 'sans-serif'],
+                manrope: ['var(--font-meridian)', 'system-ui', 'sans-serif'],
             },
             colors: {
                 blog: {

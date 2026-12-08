@@ -19,9 +19,8 @@ const theme = create({
 
     // Typography
     fontBase:
-        '"Manrope", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
-    fontCode:
-        '"Geist Mono", ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace',
+        '"Meridian", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif',
+    fontCode: 'ui-monospace, "SF Mono", Menlo, Monaco, Consolas, monospace',
 
     // Text colors
     textColor: '#1f2937',

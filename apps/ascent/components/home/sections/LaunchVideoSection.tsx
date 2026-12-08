@@ -58,7 +58,7 @@ export default function LaunchVideoSection() {
             >
                 <div className="inline-flex items-center gap-3 text-foreground transition-colors font-mono text-sm">
                     <span>🎉</span>
-                    <span>Blend&apos;s Launch Video</span>
+                    <span>Product launch video</span>
                     <span
                         className={cn(
                             'text-gray-400 transition-transform duration-200',

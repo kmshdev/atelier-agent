@@ -4,56 +4,33 @@
 
 /* Font face declarations */
 @font-face {
-    font-family: 'Geist';
-    src: url('https://cdn.jsdelivr.net/npm/geist@1.2.0/dist/fonts/geist-sans/GeistVariableVF.woff2')
-        format('woff2-variations');
+    font-family: 'Meridian';
+    src: url('/fonts/meridian.woff2') format('woff2');
     font-weight: 100 900;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Geist Mono';
-    src: url('https://cdn.jsdelivr.net/npm/geist@1.2.0/dist/fonts/geist-mono/GeistMonoVariableVF.woff2')
-        format('woff2-variations');
-    font-weight: 100 900;
-    font-style: normal;
-    font-display: swap;
-}
-
-@font-face {
-    font-family: 'Manrope';
-    src: url('https://fonts.gstatic.com/s/manrope/v15/xn7gYHE41ni1AdIRmmbx.woff2')
-        format('woff2-variations');
-    font-weight: 200 800;
     font-style: normal;
     font-display: swap;
 }
 
 /* CSS variables for fonts */
 :root {
-    --font-geist:
-        'Geist', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    --font-meridian:
+        'Meridian', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
         sans-serif;
-    --font-geist-mono:
-        'Geist Mono', ui-monospace, 'SF Mono', Menlo, Monaco, Consolas,
-        monospace;
-    --font-manrope:
-        'Manrope', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
-        sans-serif;
+    --font-system-mono:
+        ui-monospace, 'SF Mono', Menlo, Monaco, Consolas, monospace;
 }
 
 /* Tailwind theme configuration */
 @theme {
-    --font-sans: var(--font-geist);
-    --font-mono: var(--font-geist-mono);
-    --font-manrope: var(--font-manrope);
+    --font-sans: var(--font-meridian);
+    --font-mono: var(--font-system-mono);
+    --font-manrope: var(--font-meridian);
 }
 
-/* Global font styles - Geist as default */
+/* Global font styles - Meridian as default */
 html,
 body {
-    font-family: var(--font-geist);
+    font-family: var(--font-meridian);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }

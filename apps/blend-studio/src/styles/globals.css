@@ -1,11 +1,18 @@
-@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&display=swap');
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+    font-family: 'Meridian';
+    src: url('/fonts/meridian.woff2') format('woff2');
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+}
+
 body {
     @apply antialiased;
+    font-family: 'Meridian', system-ui, sans-serif;
 }
 
 .title {

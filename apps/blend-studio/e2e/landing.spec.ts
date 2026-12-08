@@ -24,7 +24,7 @@ test.describe('Studio - Mock Mode', () => {
     })
 
     test('shows branch list with mock data', async ({ page }) => {
-        await expect(page.getByText('Juspay Default')).toBeVisible()
+        await expect(page.getByText('WikiTales Default')).toBeVisible()
         await expect(page.getByText('Starter Purple')).toBeVisible()
         await expect(page.getByText('Acme Light')).toBeVisible()
     })
@@ -36,9 +36,9 @@ test.describe('Studio - Mock Mode', () => {
     })
 
     test('can navigate to editor page', async ({ page }) => {
-        await page.getByText('Juspay Default').click()
+        await page.getByText('WikiTales Default').click()
         await page.waitForURL(/\/studio\/editor\//)
-        await expect(page.getByText(/juspay\/default/)).toBeVisible()
+        await expect(page.getByText(/wikitales\/default/)).toBeVisible()
     })
 })
 
@@ -46,7 +46,7 @@ test.describe('Token Editor', () => {
     test.beforeEach(async ({ page }) => {
         await page.goto('/studio')
         await page.waitForLoadState('networkidle')
-        await page.getByText('Juspay Default').click()
+        await page.getByText('WikiTales Default').click()
         await page.waitForURL(/\/studio\/editor\//)
         await page.waitForLoadState('networkidle')
     })

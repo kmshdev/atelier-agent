@@ -4,7 +4,7 @@
  * Ready-to-use brand configurations for common use cases.
  * Used by the CLI `brand --preset` command and the dashboard preset selector.
  *
- * The default preset is "blend" (Juspay Blend Design System).
+ * The default preset is "blend" (legacy design-system defaults).
  * Users can create their own custom presets via the Token Studio dashboard.
  */
 
@@ -18,10 +18,10 @@ export const PRESET_BLEND_DEFAULT: BrandConfig = {
     // No overrides — use Blend foundation as-is
 }
 
-/** Juspay brand theme — blue primary, default radius. */
-export const PRESET_JUSPAY: BrandConfig = {
-    brandId: 'juspay/default',
-    name: 'Juspay',
+/** WikiTales brand theme — blue primary, default radius. */
+export const PRESET_WIKITALES: BrandConfig = {
+    brandId: 'wikitales/default',
+    name: 'WikiTales',
     version: '1.0.0',
     colors: {
         primary: {
@@ -116,7 +116,7 @@ export const PRESET_ORANGE: BrandConfig = {
  */
 export const PRESETS: Record<string, BrandConfig> = {
     blend: PRESET_BLEND_DEFAULT,
-    juspay: PRESET_JUSPAY,
+    wikitales: PRESET_WIKITALES,
     purple: PRESET_PURPLE,
     green: PRESET_GREEN,
     orange: PRESET_ORANGE,

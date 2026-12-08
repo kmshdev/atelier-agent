@@ -23,7 +23,7 @@ export {
     listPresets,
     PRESETS,
     PRESET_BLEND_DEFAULT,
-    PRESET_JUSPAY,
+    PRESET_WIKITALES,
     PRESET_PURPLE,
     PRESET_GREEN,
     PRESET_ORANGE,

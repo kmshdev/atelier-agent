@@ -28,7 +28,7 @@ const MOBILE_NAV_LABELS = [
 
 const MORE_META: Record<string, { desc: string }> = {
     Docs: {
-        desc: 'Documentation for Blend and related tools',
+        desc: 'Create and publish documentation',
     },
     Storybook: {
         desc: 'Component library and examples',
@@ -37,10 +37,10 @@ const MORE_META: Record<string, { desc: string }> = {
         desc: 'Guides & updates from the team',
     },
     Changelog: {
-        desc: "What's new with Blend",
+        desc: "What's new with WikiTales",
     },
     Showcase: {
-        desc: 'Built with Blend by the community',
+        desc: 'Published documentation examples',
     },
 }
 
@@ -127,7 +127,7 @@ export default function Navbar() {
                         className="flex items-center font-semibold text-foreground"
                         aria-label="Home"
                     >
-                        Blend
+                        WikiTales
                     </Link>
                     <VersionToggle />
                 </div>

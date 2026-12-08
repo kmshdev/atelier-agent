@@ -5,8 +5,8 @@
 
 // External URLs - used across all modules
 export const SHARED_EXTERNAL_URLS = {
-    GITHUB: 'https://github.com/juspay/blend-design-system',
-    STORYBOOK: 'https://blend.juspay.design/storybook',
+    GITHUB: 'https://github.com/kmshdev/atelier-agent',
+    STORYBOOK: '/storybook',
 } as const
 
 // Route paths - consistent across all modules
@@ -36,7 +36,7 @@ export const SHARED_NAVIGATION_LABELS = {
 
 // Common metadata structure
 export const SHARED_METADATA_DEFAULTS = {
-    author: 'Blend Team',
+    author: 'WikiTales contributors',
     siteUrl: process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000',
     language: 'en-US',
 } as const

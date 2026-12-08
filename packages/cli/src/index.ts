@@ -12,7 +12,7 @@
  *   npx blend-studio init --env staging       # explicit Studio deployment URL preset
  *   npx blend-studio brand                   # interactive branding
  *   npx blend-studio brand --preset juspay   # use a preset
- *   npx blend-studio pull juspay/default     # pull from studio
+ *   npx blend-studio pull wikitales/default # pull from studio
  *   npx blend-studio push                    # push to studio
  *   npx blend-studio list                    # list branches
  *   npx blend-studio diff                    # see overrides

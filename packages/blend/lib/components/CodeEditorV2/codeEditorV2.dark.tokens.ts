@@ -63,7 +63,7 @@ export const darkCodeEditorV2Tokens = (
                     },
                 },
                 code: {
-                    fontFamily: "'JetBrains Mono'",
+                    fontFamily: 'monospace',
                     fontSize: '11px',
                     lineHeight: '1.5',
                     paddingTop: foundationToken.unit[4],
@@ -148,7 +148,7 @@ export const darkCodeEditorV2Tokens = (
                     },
                 },
                 code: {
-                    fontFamily: "'JetBrains Mono'",
+                    fontFamily: 'monospace',
                     fontSize: '12px',
                     lineHeight: '1.6',
                     paddingTop: foundationToken.unit[4],

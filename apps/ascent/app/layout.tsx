@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Script from 'next/script'
-import { Geist, Geist_Mono, Manrope } from 'next/font/google'
+import localFont from 'next/font/local'
 import { METADATA_CONFIG } from '@/lib/config'
 import { GoogleAnalytics } from '@/components/googleAnalytics/GoogleAnalytics'
 import './globals.css'
@@ -8,21 +8,10 @@ import { ThemeScript } from '@/components/ui/ThemeToggle/ThemeScript'
 
 const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
 
-const geistSans = Geist({
-    variable: '--font-geist-sans',
-    subsets: ['latin'],
-    display: 'swap',
-})
-
-const geistMono = Geist_Mono({
-    variable: '--font-geist-mono',
-    subsets: ['latin'],
-    display: 'swap',
-})
-
-const manrope = Manrope({
-    variable: '--font-manrope',
-    subsets: ['latin'],
+const meridian = localFont({
+    src: '../public/fonts/meridian.woff2',
+    variable: '--font-meridian',
+    weight: '100 900',
     display: 'swap',
 })
 
@@ -60,7 +49,7 @@ export default function RootLayout({
                 <meta name="theme-color" content="#000000" />
             </head>
             <body
-                className={`${geistSans.variable} ${geistMono.variable} ${manrope.variable} font-sans antialiased`}
+                className={`${meridian.variable} font-sans antialiased`}
                 suppressHydrationWarning
             >
                 {children}

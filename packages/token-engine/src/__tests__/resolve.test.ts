@@ -188,7 +188,7 @@ describe('buildBrandFoundation', () => {
             display: 'Roboto',
             body: 'Roboto',
             heading: 'Roboto',
-            mono: 'SF Mono',
+            mono: 'monospace',
         })
     })
 

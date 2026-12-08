@@ -307,9 +307,9 @@
     --shadow-card-md: var(--shadow-md);
     --color-nav-section-text: var(--nav-section-text);
     --color-nav-section-text-foreground: var(--nav-section-text-foreground);
-    --font-sans: var(--font-geist-sans);
-    --font-mono: var(--font-geist-mono);
-    --font-manrope: var(--font-manrope);
+    --font-sans: var(--font-meridian), system-ui, sans-serif;
+    --font-mono: ui-monospace, 'SF Mono', Menlo, Monaco, Consolas, monospace;
+    --font-manrope: var(--font-meridian), system-ui, sans-serif;
 }
 
 @theme {
@@ -402,7 +402,7 @@ body {
     scrollbar-gutter: stable;
     background: var(--background);
     color: var(--foreground);
-    font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+    font-family: var(--font-meridian), system-ui, sans-serif;
 }
 z * {
     scrollbar-width: none;
@@ -437,8 +437,7 @@ z * {
 
 pre,
 code {
-    font-family:
-        var(--font-geist-mono), 'Menlo', 'Monaco', 'Courier New', monospace;
+    font-family: var(--font-mono);
     font-size: 14px;
 }
 
@@ -625,7 +624,7 @@ select:focus {
 pre,
 code {
     font-family:
-        'JetBrains Mono', 'Fira Code', ui-monospace, Menlo, Monaco, Consolas,
+        ui-monospace, 'SF Mono', Menlo, Monaco, Consolas, 'Courier New',
         monospace;
 }
 

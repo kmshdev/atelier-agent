@@ -9,7 +9,7 @@ export function BlogHeader() {
                     Blogs
                 </h1>
                 <p className="text-[16px] font-normal tracking-[-0.32px] text-foreground">
-                    {`// Juspay Design`}
+                    {`// WikiTales`}
                 </p>
             </div>
 

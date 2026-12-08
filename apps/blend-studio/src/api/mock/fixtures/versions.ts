@@ -1,15 +1,15 @@
 import type { Version } from '@juspay/blend-design-system/tokens'
-import { JuspayDefaultConfig } from './brand-configs'
+import { WikiTalesDefaultConfig } from './brand-configs'
 
 export const versions: Map<string, Version[]> = new Map([
     [
-        'juspay/default',
+        'wikitales/default',
         [
             {
                 id: '2.1.0',
-                branchId: 'juspay/default',
+                branchId: 'wikitales/default',
                 version: '2.1.0',
-                brandConfig: JuspayDefaultConfig,
+                brandConfig: WikiTalesDefaultConfig,
                 changelog: 'Updated primary color, improved contrast ratios',
                 isBreaking: false,
                 isPrerelease: false,
@@ -22,9 +22,9 @@ export const versions: Map<string, Version[]> = new Map([
             },
             {
                 id: '2.0.5',
-                branchId: 'juspay/default',
+                branchId: 'wikitales/default',
                 version: '2.0.5',
-                brandConfig: JuspayDefaultConfig,
+                brandConfig: WikiTalesDefaultConfig,
                 changelog: 'Bug fixes for dark mode',
                 isBreaking: false,
                 isPrerelease: false,

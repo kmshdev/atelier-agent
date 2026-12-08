@@ -102,7 +102,7 @@ export function WelcomeOnboarding({ onComplete }: WelcomeOnboardingProps) {
             content: (
                 <div className="mt-6 space-y-3">
                     <BranchExample
-                        name="Juspay Default"
+                        name="WikiTales Default"
                         detail="Blue primary, default radius"
                         status="Published v2.1.0"
                         color="#3B82F6"
@@ -149,7 +149,7 @@ export function WelcomeOnboarding({ onComplete }: WelcomeOnboardingProps) {
                             # In your project:
                         </div>
                         <div className="text-xs font-mono text-green-400">
-                            npx blend-studio pull juspay/default
+                            npx blend-studio pull wikitales/default
                         </div>
                         <div className="text-xs font-mono text-gray-500 mt-1">
                             # Done. All components render with your branding.

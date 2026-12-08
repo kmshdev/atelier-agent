@@ -262,7 +262,7 @@ const SidebarV2Demo = () => {
             window.removeEventListener('select-demo', handler as EventListener)
     }, [])
 
-    const [activeTenant, setActiveTenant] = useState<string>('Juspay')
+    const [activeTenant, setActiveTenant] = useState<string>('WikiTales')
     const [activeMerchant, setActiveMerchant] =
         useState<string>('design-system')
 
@@ -296,7 +296,7 @@ const SidebarV2Demo = () => {
             showInPanel: boolean
         })[] => [
             {
-                label: 'Juspay',
+                label: 'WikiTales',
                 icon: (
                     <IndianRupee
                         style={{ width: '24px', height: '24px' }}

@@ -1,10 +1,10 @@
-# Design System — Blend by Juspay
+# WikiTales Design Interface
 
 ## 1. Visual Theme & Atmosphere
 
-Blend is a fintech-grade, token-driven design system built for Juspay's payment infrastructure products. The visual language is **clinical yet approachable** — a clean, neutral canvas where information density is high but never overwhelming. Surfaces are light (`#FFFFFF` / `#F5F7FA`), text is near-black (`#0E121B` / `#222530`), and the singular brand accent is **Primary Blue** (`#2B7FFF`) — a confident, trustworthy blue that anchors CTAs, active states, and interactive feedback.
+WikiTales is a design interface for published documentation. Its visual language is **clear and approachable** — a calm canvas that supports information-dense pages without overwhelming readers. Surfaces are light (`#FFFFFF` / `#F5F7FA`), text is near-black (`#0E121B` / `#222530`), and the primary blue accent (`#2B7FFF`) anchors calls to action, active states, and interactive feedback.
 
-The typography uses **Inter Display** — a precision-engineered variable font optimized for UI density. Inter's tall x-height and open apertures ensure legibility at small sizes (10px body-xs through 14px body-md), which is critical for data-heavy financial dashboards. The system avoids decorative treatments entirely: no italics for emphasis, no display serifs, no gradient text. Weight 500 (medium) dominates UI chrome, 600 (semibold) marks headings and emphasis, and 400 (regular) handles body text and descriptions.
+The typography uses **Meridian**, a variable transitional serif with an even color and large x-height suited to documentation, dashboards, and long reads. Weight 500 (medium) dominates UI chrome, 600 (semibold) marks headings and emphasis, and 400 (regular) handles body text and descriptions. Code uses the platform monospace stack until Berkeley Mono assets are supplied.
 
 What distinguishes Blend is its **hierarchical token architecture**: foundation tokens (`FOUNDATION_THEME`) define primitives (colors, spacing, shadows, borders), and component tokens consume those primitives through factory functions that accept a `theme` parameter (`light` or `dark`). This two-layer system means every component is theme-aware by default. The shadow system is restrained — seven graduated levels from `xs` (barely perceptible 1px lift) to `full` (dramatic 48px depth) — keeping surfaces flat and data-forward rather than skeuomorphic. Border radii range from sharp (0px–4px for inline elements) to softly rounded (12px–20px for cards and modals) but never pill-shaped for containers — `9999px` is reserved for badges, tags, and avatar circles.
 
@@ -13,7 +13,7 @@ What distinguishes Blend is its **hierarchical token architecture**: foundation 
 - Neutral canvas: white (`#FFFFFF`) and cool gray (`#F5F7FA`) surfaces
 - Primary Blue (`#2B7FFF`) as the singular brand accent for CTAs and active states
 - Seven semantic color scales: gray, primary (blue), purple, orange, red, green, yellow — each with 11–15 shades from 50 to 950
-- Inter Display for all UI text; SF Mono for code
+- Meridian for interface and documentation text; platform monospace for code
 - Two-layer token architecture: foundation → component, with light/dark theme switching
 - Restrained shadow system: 7 elevation levels + 2 focus rings
 - Near-black text (`#0E121B`) — deep and ink-like, not warm
@@ -95,29 +95,29 @@ What distinguishes Blend is its **hierarchical token architecture**: foundation 
 
 ### Font Family
 
-- **Primary (all UI)**: `InterDisplay`, fallbacks: `-apple-system, system-ui, Roboto, Helvetica Neue, sans-serif`
-- **Code / Mono**: `SF Mono`, fallbacks: `Menlo, Monaco, Consolas, monospace`
+- **Primary (all UI)**: `Meridian`, fallbacks: `-apple-system, system-ui, Roboto, Helvetica Neue, sans-serif`
+- **Code / Mono**: platform monospace stack; Berkeley Mono will be added when supplied
 
 ### Hierarchy
 
-| Role        | Font         | Size (px) | Weight | Line Height (px) | Letter Spacing | Notes                              |
-| ----------- | ------------ | --------- | ------ | ---------------- | -------------- | ---------------------------------- |
-| Display XL  | InterDisplay | 72        | 700    | 78               | 0              | Hero sections, landing pages       |
-| Display LG  | InterDisplay | 64        | 700    | 70               | 0              | Page hero headings                 |
-| Display MD  | InterDisplay | 56        | 700    | 64               | 0              | Section hero headings              |
-| Display SM  | InterDisplay | 48        | 700    | 56               | 0              | Large section headings             |
-| Heading 2XL | InterDisplay | 40        | 600    | 46               | 0              | Page titles                        |
-| Heading XL  | InterDisplay | 32        | 600    | 38               | 0              | Section titles                     |
-| Heading LG  | InterDisplay | 24        | 600    | 32               | 0              | Card headings, dialog titles       |
-| Heading MD  | InterDisplay | 20        | 600    | 28               | 0              | Sub-section headings               |
-| Heading SM  | InterDisplay | 18        | 600    | 24               | 0              | Small headings, sidebar titles     |
-| Body LG     | InterDisplay | 16        | 400    | 24               | 0              | Primary body text, paragraphs      |
-| Body MD     | InterDisplay | 14        | 400    | 20               | 0              | Standard UI text, descriptions     |
-| Body SM     | InterDisplay | 12        | 400    | 18               | 0              | Secondary text, captions, metadata |
-| Body XS     | InterDisplay | 10        | 400    | 14               | 0              | Micro text, badges, timestamps     |
-| Code LG     | SF Mono      | 14        | 400    | 18               | 0              | Inline code, code blocks           |
-| Code MD     | SF Mono      | 12        | 400    | 18               | 0              | Standard code text                 |
-| Code SM     | SF Mono      | 10        | 400    | 14               | 0              | Small code, line numbers           |
+| Role        | Font      | Size (px) | Weight | Line Height (px) | Letter Spacing | Notes                              |
+| ----------- | --------- | --------- | ------ | ---------------- | -------------- | ---------------------------------- |
+| Display XL  | Meridian  | 72        | 700    | 78               | 0              | Hero sections, landing pages       |
+| Display LG  | Meridian  | 64        | 700    | 70               | 0              | Page hero headings                 |
+| Display MD  | Meridian  | 56        | 700    | 64               | 0              | Section hero headings              |
+| Display SM  | Meridian  | 48        | 700    | 56               | 0              | Large section headings             |
+| Heading 2XL | Meridian  | 40        | 600    | 46               | 0              | Page titles                        |
+| Heading XL  | Meridian  | 32        | 600    | 38               | 0              | Section titles                     |
+| Heading LG  | Meridian  | 24        | 600    | 32               | 0              | Card headings, dialog titles       |
+| Heading MD  | Meridian  | 20        | 600    | 28               | 0              | Sub-section headings               |
+| Heading SM  | Meridian  | 18        | 600    | 24               | 0              | Small headings, sidebar titles     |
+| Body LG     | Meridian  | 16        | 400    | 24               | 0              | Primary body text, paragraphs      |
+| Body MD     | Meridian  | 14        | 400    | 20               | 0              | Standard UI text, descriptions     |
+| Body SM     | Meridian  | 12        | 400    | 18               | 0              | Secondary text, captions, metadata |
+| Body XS     | Meridian  | 10        | 400    | 14               | 0              | Micro text, badges, timestamps     |
+| Code LG     | monospace | 14        | 400    | 18               | 0              | Inline code, code blocks           |
+| Code MD     | monospace | 12        | 400    | 18               | 0              | Standard code text                 |
+| Code SM     | monospace | 10        | 400    | 14               | 0              | Small code, line numbers           |
 
 ### Weight Usage
 
@@ -706,18 +706,18 @@ Components use responsive token maps (`sm` / `lg`) to adjust:
 - **Card shadow**: `0px 2px 3px 0px rgba(5,5,6, 0.05)`
 - **Dropdown shadow**: `0px 3px 16px 3px rgba(5,5,6, 0.07)`
 - **Focus ring**: `0px 0px 0px 3px #EFF6FF`
-- **Font family**: `InterDisplay`
-- **Code font**: `SF Mono`
+- **Font family**: `Meridian`
+- **Code font**: platform monospace (Berkeley Mono to follow when provided)
 
 ### Example Component Prompts
 
-- **"Create a primary button"**: `#2B7FFF` background, `#FFFFFF` text, `8px` radius, 14px InterDisplay weight 500, height 36px (md). Hover: `#0561E2`. Focus: `0px 0px 0px 3px #EFF6FF` ring. Disabled: `#BEDBFF` bg, reduced opacity.
+- **"Create a primary button"**: `#2B7FFF` background, `#FFFFFF` text, `8px` radius, 14px Meridian weight 500, height 36px (md). Hover: `#0561E2`. Focus: `0px 0px 0px 3px #EFF6FF` ring. Disabled: `#BEDBFF` bg, reduced opacity.
 
-- **"Design a text input"**: White background, `1px solid #E1E4EA` border, `8px` radius, 14px InterDisplay weight 400 text in `#0E121B`, placeholder in `#99A0AE`. Label above: 12px weight 500 `#2B303B`. Focus: border `#2B7FFF` + `0px 0px 0px 3px #EFF6FF`. Error: border `#FB2C36` + helper text in red below.
+- **"Design a text input"**: White background, `1px solid #E1E4EA` border, `8px` radius, 14px Meridian weight 400 text in `#0E121B`, placeholder in `#99A0AE`. Label above: 12px weight 500 `#2B303B`. Focus: border `#2B7FFF` + `0px 0px 0px 3px #EFF6FF`. Error: border `#FB2C36` + helper text in red below.
 
 - **"Build a data card"**: White background, `1px solid #E1E4EA` border, `12px` radius, `0px 2px 3px 0px rgba(5,5,6, 0.05)` shadow, `16px` padding. Title: 16px weight 600 `#0E121B`. Description: 14px weight 400 `#717784`. Hover: shadow transitions to `0px 2px 8px 1px rgba(5,5,6, 0.07)`.
 
-- **"Create a dropdown menu"**: White surface, `12px` radius, `0px 3px 16px 3px rgba(5,5,6, 0.07)` shadow, `1px solid #E1E4EA` border. Items: 14px InterDisplay weight 400, `8px 12px` padding. Hover: `#F5F7FA` background. Selected: `#EFF6FF` background, `#2B7FFF` text.
+- **"Create a dropdown menu"**: White surface, `12px` radius, `0px 3px 16px 3px rgba(5,5,6, 0.07)` shadow, `1px solid #E1E4EA` border. Items: 14px Meridian weight 400, `8px 12px` padding. Hover: `#F5F7FA` background. Selected: `#EFF6FF` background, `#2B7FFF` text.
 
 - **"Design an alert banner (error)"**: `#FEF2F2` background, `1px solid #FFC9C9` border, `8px` radius. Icon: red error icon. Title: 14px weight 600 `#FB2C36`. Description: 14px weight 400 `#82181A`. Close button top-right.
 

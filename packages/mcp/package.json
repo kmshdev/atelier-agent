@@ -30,22 +30,23 @@
     "keywords": [
         "mcp",
         "model-context-protocol",
-        "blend",
+        "wikitales",
         "design-system",
+        "documentation",
         "react",
         "components"
     ],
-    "author": "Juspay",
+    "author": "WikiTales contributors",
     "license": "MIT",
     "repository": {
         "type": "git",
-        "url": "git+https://github.com/juspay/blend-design-system.git",
+        "url": "git+https://github.com/kmshdev/atelier-agent.git",
         "directory": "packages/mcp"
     },
     "bugs": {
-        "url": "https://github.com/juspay/blend-design-system/issues"
+        "url": "https://github.com/kmshdev/atelier-agent/issues"
     },
-    "homepage": "https://github.com/juspay/blend-design-system/tree/main/packages/mcp#readme",
+    "homepage": "https://github.com/kmshdev/atelier-agent/tree/main/packages/mcp#readme",
     "engines": {
         "node": ">=18.0.0"
     }

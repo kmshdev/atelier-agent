@@ -3,7 +3,6 @@ import {
     FileCodeIcon,
     ArrowSquareOutIcon,
 } from '@phosphor-icons/react/dist/ssr'
-import CopyButton from './CopyButton'
 import Link from 'next/link'
 
 export default function DeveloperSection() {
@@ -58,28 +57,6 @@ export default function DeveloperSection() {
                             </div>
                         </div>
                     </div>
-                </div>
-            </div>
-
-            <div className="hidden lg:block border-t border-border">
-                <div className="flex items-center gap-1 px-3 pt-2">
-                    <button className="text-xs font-mono text-muted-foreground px-2 py-1">
-                        OUTPUT
-                    </button>
-                    <button className="text-xs font-mono text-foreground px-2 py-1 border-b-2 border-foreground">
-                        TERMINAL
-                    </button>
-                </div>
-                <div className="px-3 py-2 flex items-center">
-                    <code className="text-sm font-mono text-red-500 dark:text-blue-500 px-2">
-                        npm install{' '}
-                        <span className="text-muted-foreground">@</span>
-                        juspay<span className="text-muted-foreground">/</span>
-                        blend<span className="text-muted-foreground">-</span>
-                        design<span className="text-muted-foreground">-</span>
-                        system
-                    </code>
-                    <CopyButton text="npm install @juspay/blend-design-system" />
                 </div>
             </div>
         </div>

@@ -239,7 +239,7 @@ Consider setting up GitHub Actions for automated publishing:
 For questions about publishing:
 
 1. Check npm documentation: https://docs.npmjs.com/
-2. Contact the Juspay development team
+2. Contact the WikiTales maintainers through the repository's issue tracker
 3. Create an issue in the repository
 
 ---

@@ -218,7 +218,7 @@ export type {
 export { getPreset, listPresets, PRESETS } from './presets'
 export {
     PRESET_BLEND_DEFAULT,
-    PRESET_JUSPAY,
+    PRESET_WIKITALES,
     PRESET_PURPLE,
     PRESET_GREEN,
     PRESET_ORANGE,

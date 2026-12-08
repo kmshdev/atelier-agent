@@ -1,6 +1,6 @@
-# Blend Monitor
+# WikiTales Monitor
 
-A monitoring dashboard for the Blend Design System, tracking component usage, NPM statistics, and integration health.
+A monitoring dashboard for WikiTales, tracking component usage, NPM statistics, and integration health.
 
 ## Architecture
 
@@ -202,4 +202,4 @@ Common types and interfaces used across frontend and backend:
 
 ## License
 
-Internal use only - Juspay Technologies
+Internal tooling for WikiTales

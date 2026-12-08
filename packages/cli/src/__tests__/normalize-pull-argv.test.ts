@@ -7,7 +7,7 @@ describe('normalizeArgvForPullVersion', () => {
             'node',
             'blend-studio',
             'pull',
-            'juspay/default',
+            'wikitales/default',
             '--version',
             '1.0.3',
         ])
@@ -15,7 +15,7 @@ describe('normalizeArgvForPullVersion', () => {
             'node',
             'blend-studio',
             'pull',
-            'juspay/default',
+            'wikitales/default',
             '--branch-version',
             '1.0.3',
         ])

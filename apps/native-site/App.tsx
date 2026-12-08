@@ -2,7 +2,6 @@ import { useCallback, useMemo, useState } from 'react'
 import type { ReactElement } from 'react'
 import { StatusBar, StyleSheet, View } from 'react-native'
 import type { LayoutChangeEvent } from 'react-native'
-import { useFonts } from 'expo-font'
 import { GestureHandlerRootView } from 'react-native-gesture-handler'
 import { SafeAreaProvider } from 'react-native-safe-area-context'
 import {
@@ -41,7 +40,6 @@ import Playground from './playground/Playground'
 import { ChromeContext, DARK_CHROME, LIGHT_CHROME } from './playground/chrome'
 import { COMPONENT_GROUPS, findSpec } from './playground/specs'
 import { useHideOnScroll } from './playground/useHideOnScroll'
-import interDisplayRegular from './assets/fonts/InterDisplay-Regular.ttf'
 
 /**
  * The nav Sidebar picks the component; the playground is the whole screen.
@@ -137,23 +135,6 @@ const TEAMS = [
 ]
 
 export default function App() {
-    // Blend's `Text` asks for the family by name (`fonts.ts`'s docblock) —
-    // it never loads the file itself. Without this, every weight falls back
-    // to whatever the platform substitutes for an unmatched font name.
-    //
-    // `expo-font`'s `useFonts` maps one literal family name to one file —
-    // there is no per-weight sub-map (unlike the web apps' CSS `@font-face`,
-    // which declares several weights under one family name and lets the
-    // browser pick). Loading just the Regular face under the exact name
-    // Blend requests means heavier `fontWeight`s synthesize (faux-bold)
-    // rather than rendering their true face — a real gap, but a far smaller
-    // one than the wrong-family fallback this replaces. Giving every role
-    // its correct face would mean teaching `blend-native`'s `Text`/`fonts.ts`
-    // to pick a family name per weight, which is out of scope here.
-    const [fontsLoaded] = useFonts({
-        InterDisplay: interDisplayRegular,
-    })
-
     const [theme, setTheme] = useState<Theme>(Theme.LIGHT)
     const [componentName, setComponentName] = useState(
         COMPONENT_GROUPS[0].specs[0].name
@@ -214,17 +195,13 @@ export default function App() {
         [reveal]
     )
 
-    // Renders blank for one frame rather than flashing the wrong font —
-    // fonts.ts's substitution for an unmatched family happens here otherwise.
-    if (!fontsLoaded) return null
-
     return (
         <PlatformPreview>
             <SafeAreaProvider>
                 {/* GestureHandlerRootView backs both the drawer's edge swipe
                     and BottomSheet's pan gesture. */}
                 <GestureHandlerRootView style={styles.fill}>
-                    <BlendNativeProvider theme={theme}>
+                    <BlendNativeProvider theme={theme} fontFamily="system">
                         <ChromeContext.Provider value={chrome}>
                             <StatusBar
                                 barStyle={

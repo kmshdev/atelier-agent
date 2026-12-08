@@ -32,11 +32,7 @@ export function MobileShowcase({
 
     return (
         <main className="w-full min-h-screen bg-background overflow-y-auto">
-            <WelcomeCard
-                className="py-12 border-b border-border/40 bg-background"
-                logoSize={52}
-                logoPriority
-            />
+            <WelcomeCard className="py-12 border-b border-border/40 bg-background" />
 
             <div className="flex flex-col gap-6 px-4 pt-4">
                 {items.map((item) => (
