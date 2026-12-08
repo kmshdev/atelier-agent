@@ -86,9 +86,9 @@ Overrides are deep-merged onto the active theme's defaults — supply only the p
 
 ### Fonts
 
-Web never applies Blend's font tokens — components inherit whatever the host document loads, and the consuming app supplies InterDisplay via `@font-face`. RN has no inheritance, so the provider is the inheritance mechanism: it resolves one family per role (`display` / `body` / `heading` / `mono`, defaulting to the foundation `font.family` tokens) and `Text` applies the `body` role by default.
+Web never applies Blend's font tokens — components inherit whatever the host document loads, and the consuming app supplies its sans-serif face via `@font-face`. RN has no inheritance, so the provider is the inheritance mechanism: it resolves one family per role (`display` / `body` / `heading` / `mono`, defaulting to the foundation `font.family` tokens) and `Text` applies the `body` role by default.
 
-Consumers must load the faces themselves (e.g. `expo-font`, or native asset linking) **under the exact token family name** (`InterDisplay`); until they do, the platform falls back to the system font (with a dev warning on iOS). Opt out or override per role:
+Consumers must load the faces themselves (e.g. `expo-font`, or native asset linking) **under the exact token family name** (`Meridian`); until they do, the platform falls back to the system font (with a dev warning on iOS). Opt out or override per role:
 
 ```tsx
 <BlendNativeProvider fontFamily="system" />              // platform fonts everywhere

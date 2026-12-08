@@ -5,7 +5,7 @@ import { FOUNDATION_THEME } from '@juspay/blend-design-system/node'
  *
  * Web never applies Blend's font tokens — components inherit whatever face the
  * host document loads (`fontFamily: 'inherit'` in the primitives), and the
- * consuming app supplies InterDisplay via `@font-face`. React Native has no
+ * consuming app supplies its sans-serif face via `@font-face`. React Native has no
  * inheritance and no `@font-face`, so the provider is the inheritance
  * mechanism: it resolves one family per role and `Text` applies it.
  *

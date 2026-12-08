@@ -56,7 +56,7 @@ export const getCodeBlockDarkTokens = (
                     },
                 },
                 code: {
-                    fontFamily: "'JetBrains Mono'",
+                    fontFamily: 'monospace',
                     fontSize: '11px',
                     lineHeight: '1.5',
                     padding: {
@@ -155,7 +155,7 @@ export const getCodeBlockDarkTokens = (
                     },
                 },
                 code: {
-                    fontFamily: "'JetBrains Mono'",
+                    fontFamily: 'monospace',
                     fontSize: '12px',
                     lineHeight: '1.6',
                     padding: {

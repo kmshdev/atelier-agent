@@ -9,14 +9,14 @@ export default {
         extend: {
             fontFamily: {
                 sans: [
-                    'InterDisplay',
+                    'Meridian',
                     'system-ui',
                     'Avenir',
                     'Helvetica',
                     'Arial',
                     'sans-serif',
                 ],
-                inter: ['InterDisplay', 'sans-serif'],
+                inter: ['Meridian', 'system-ui', 'sans-serif'],
             },
             colors: {
                 background: 'var(--background)',
