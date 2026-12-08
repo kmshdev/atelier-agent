@@ -20,7 +20,7 @@ export const ROUTES = {
     home: '/',
     docs: '/docs',
     blog: '/blog',
-    blogWhyWeNamedItBlend: '/blog/why-we-named-it-blend',
+    blogWhyWikiTales: '/blog/why-wikitales',
     changelog: '/changelog',
     showcase: '/showcase',
 } as const

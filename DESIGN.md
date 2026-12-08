@@ -1,8 +1,8 @@
-# Design System — Blend by Juspay
+# WikiTales Design Interface
 
 ## 1. Visual Theme & Atmosphere
 
-Blend is a fintech-grade, token-driven design system built for Juspay's payment infrastructure products. The visual language is **clinical yet approachable** — a clean, neutral canvas where information density is high but never overwhelming. Surfaces are light (`#FFFFFF` / `#F5F7FA`), text is near-black (`#0E121B` / `#222530`), and the singular brand accent is **Primary Blue** (`#2B7FFF`) — a confident, trustworthy blue that anchors CTAs, active states, and interactive feedback.
+WikiTales is a design interface for published documentation. Its visual language is **clear and approachable** — a calm canvas that supports information-dense pages without overwhelming readers. Surfaces are light (`#FFFFFF` / `#F5F7FA`), text is near-black (`#0E121B` / `#222530`), and the primary blue accent (`#2B7FFF`) anchors calls to action, active states, and interactive feedback.
 
 The typography uses **Inter Display** — a precision-engineered variable font optimized for UI density. Inter's tall x-height and open apertures ensure legibility at small sizes (10px body-xs through 14px body-md), which is critical for data-heavy financial dashboards. The system avoids decorative treatments entirely: no italics for emphasis, no display serifs, no gradient text. Weight 500 (medium) dominates UI chrome, 600 (semibold) marks headings and emphasis, and 400 (regular) handles body text and descriptions.
 

@@ -52,7 +52,7 @@ figma.connect(
                 leftPanel={{
                     items: [
                         {
-                            label: 'Juspay',
+                            label: 'WikiTales',
                             icon: (
                                 <div className="w-6 h-6 bg-blue-500 rounded" />
                             ),

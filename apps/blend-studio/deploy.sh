@@ -49,7 +49,12 @@ if gcloud secrets describe blend-monitor-db-password &>/dev/null; then
     echo "Database password secret already exists"
 else
     echo "Creating database password secret..."
-    echo -n "Juspay@123" | gcloud secrets create blend-monitor-db-password --data-file=-
+    if [[ -z "${BLEND_MONITOR_DB_PASSWORD:-}" ]]; then
+        echo -e "${RED}❌ Set BLEND_MONITOR_DB_PASSWORD to a strong unique value before creating secrets.${NC}"
+        exit 1
+    fi
+    printf '%s' "$BLEND_MONITOR_DB_PASSWORD" | gcloud secrets create blend-monitor-db-password --data-file=-
+    unset BLEND_MONITOR_DB_PASSWORD
 fi
 
 # Check if Firebase private key secret exists

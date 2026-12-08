@@ -6,8 +6,7 @@
 // Core application constants
 export const APP_CONFIG = {
     name: 'WikiTales',
-    description:
-        'A design interface for creating and publishing documentation',
+    description: 'A design interface for creating and publishing documentation',
     url: process.env.NEXT_PUBLIC_APP_URL || 'http://localhost:3000',
     version: '0.1.0',
 

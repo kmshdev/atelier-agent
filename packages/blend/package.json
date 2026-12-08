@@ -2,7 +2,7 @@
     "name": "@juspay/blend-design-system",
     "private": false,
     "version": "0.0.39-beta.3",
-    "description": "A comprehensive React component library and design system by Juspay",
+    "description": "A React component library for the WikiTales documentation interface",
     "type": "module",
     "main": "./dist/main.js",
     "module": "./dist/main.js",
@@ -132,18 +132,18 @@
         "ui",
         "components",
         "design-system",
-        "blend",
-        "juspay"
+        "wikitales",
+        "documentation"
     ],
-    "author": "Juspay",
+    "author": "WikiTales contributors",
     "license": "MIT",
-    "homepage": "https://blend.juspay.design/",
+    "homepage": "https://github.com/kmshdev/atelier-agent",
     "repository": {
         "type": "git",
-        "url": "https://github.com/juspay/blend-design-system.git"
+        "url": "https://github.com/kmshdev/atelier-agent.git"
     },
     "bugs": {
-        "url": "https://github.com/juspay/blend-design-system/issues"
+        "url": "https://github.com/kmshdev/atelier-agent/issues"
     },
     "eslintConfig": {
         "extends": [

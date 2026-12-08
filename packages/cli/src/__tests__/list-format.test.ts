@@ -24,8 +24,8 @@ describe('list formatting', () => {
 
         const branches: ListBranchRow[] = [
             {
-                brandId: 'juspay/default',
-                name: 'Blend Default',
+                brandId: 'wikitales/default',
+                name: 'WikiTales Default',
                 status: 'published',
                 latestVersion: '1.2.3',
                 updatedAt: '2026-01-01T00:00:00.000Z',
@@ -37,8 +37,8 @@ describe('list formatting', () => {
             now,
         })
 
-        expect(lines[0]).toBe('  Blend Default')
-        expect(lines[1]).toBe('  ID: juspay/default')
+        expect(lines[0]).toBe('  WikiTales Default')
+        expect(lines[1]).toBe('  ID: wikitales/default')
         expect(lines[2]).toBe('  [published] v1.2.3')
         expect(lines[3]).toBe('  Updated: yesterday')
         expect(lines[4]).toBe('')

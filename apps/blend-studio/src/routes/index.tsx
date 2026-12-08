@@ -330,7 +330,7 @@ function WorkflowSection() {
                                 step={4}
                                 title="Developer Pulls"
                                 description="Developer runs one CLI command to pull the tokens into their project."
-                                code="npx blend-studio pull juspay/default"
+                                code="npx blend-studio pull wikitales/default"
                             />
                         </div>
                     </div>
@@ -420,7 +420,7 @@ function CliSection() {
                     description="Generate tokens from a single hex color"
                 />
                 <CliCommand
-                    command="pull juspay/default"
+                    command="pull wikitales/default"
                     description="Pull published tokens from studio into your project"
                 />
                 <CliCommand
@@ -486,7 +486,7 @@ function UsageSection() {
                                 # 2. Pull a published branch
                             </div>
                             <div className="text-green-400">
-                                npx blend-studio pull juspay/default
+                                npx blend-studio pull wikitales/default
                             </div>
                             <div className="text-gray-500 mt-3">
                                 # 3. Wrap your app
@@ -519,7 +519,7 @@ function UsageSection() {
                                 # Switch to default brand
                             </div>
                             <div className="text-green-400">
-                                npx blend-studio pull juspay/default
+                                npx blend-studio pull wikitales/default
                             </div>
                             <div className="text-gray-500 mt-3">
                                 # Switch to a custom brand

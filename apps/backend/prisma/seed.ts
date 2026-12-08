@@ -111,7 +111,7 @@ async function main() {
     // -----------------------------------------------------------------------
     const branchIds = {
         blendDefault: randomUUID(),
-        juspayDefault: randomUUID(),
+        wikiTalesDefault: randomUUID(),
         starterPurple: randomUUID(),
         starterGreen: randomUUID(),
     }
@@ -140,19 +140,19 @@ async function main() {
         }),
         prisma.branch.create({
             data: {
-                id: branchIds.juspayDefault,
+                id: branchIds.wikiTalesDefault,
                 organizationId: orgId,
-                branchSlug: 'juspay/default',
-                name: 'Juspay Default',
+                branchSlug: 'wikitales/default',
+                name: 'WikiTales Default',
                 description:
-                    'Juspay brand theme with blue primary — the default preset',
+                    'WikiTales brand theme with blue primary — the default preset',
                 status: 'published',
                 visibility: 'team',
                 createdBy: admin.id,
                 createdByName: admin.displayName || 'Admin',
                 tokenConfig: {
-                    brandId: 'juspay/default',
-                    name: 'Juspay',
+                    brandId: 'wikitales/default',
+                    name: 'WikiTales',
                     version: '1.0.0',
                     colors: {
                         primary: {
@@ -241,7 +241,7 @@ async function main() {
             data: { branchId: branchIds.blendDefault, tagId: tags[0].id },
         }),
         prisma.branchTag.create({
-            data: { branchId: branchIds.juspayDefault, tagId: tags[4].id },
+            data: { branchId: branchIds.wikiTalesDefault, tagId: tags[4].id },
         }),
         prisma.branchTag.create({
             data: { branchId: branchIds.starterPurple, tagId: tags[2].id },
@@ -273,26 +273,26 @@ async function main() {
         }),
         prisma.branchVersion.create({
             data: {
-                branchId: branchIds.juspayDefault,
+                branchId: branchIds.wikiTalesDefault,
                 version: '1.0.0',
                 tokenConfig: {
-                    brandId: 'juspay/default',
-                    name: 'Juspay',
+                    brandId: 'wikitales/default',
+                    name: 'WikiTales',
                     version: '1.0.0',
                     colors: { primary: { '500': '#3B82F6' } },
                 },
-                changelog: 'Initial Juspay branding',
+                changelog: 'Initial WikiTales branding',
                 publishedBy: admin.id,
                 publishedByName: admin.displayName || 'Admin',
             },
         }),
         prisma.branchVersion.create({
             data: {
-                branchId: branchIds.juspayDefault,
+                branchId: branchIds.wikiTalesDefault,
                 version: '1.2.0',
                 tokenConfig: {
-                    brandId: 'juspay/default',
-                    name: 'Juspay',
+                    brandId: 'wikitales/default',
+                    name: 'WikiTales',
                     version: '1.2.0',
                     colors: { primary: { '500': '#3B82F6' } },
                 },
@@ -380,8 +380,8 @@ async function main() {
                 actorId: admin.id,
                 actorEmailHash: adminEmailHash,
                 targetType: 'branch',
-                targetId: branchIds.juspayDefault,
-                metadata: { name: 'Juspay Default' },
+                targetId: branchIds.wikiTalesDefault,
+                metadata: { name: 'WikiTales Default' },
             },
         }),
         prisma.auditLog.create({
@@ -391,7 +391,7 @@ async function main() {
                 actorId: admin.id,
                 actorEmailHash: adminEmailHash,
                 targetType: 'branch',
-                targetId: branchIds.juspayDefault,
+                targetId: branchIds.wikiTalesDefault,
                 metadata: { version: '1.2.0' },
             },
         }),

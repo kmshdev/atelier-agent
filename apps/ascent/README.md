@@ -1,4 +1,4 @@
-# Ascent - Blend Design System Documentation
+# Ascent - WikiTales Documentation
 
 > Modern Next.js documentation site with blog, docs, and changelog functionality
 
@@ -131,8 +131,8 @@ Edit `app/lib/config/app.ts`:
 
 ```typescript
 export const APP_CONFIG = {
-    name: 'Blend Design System',
-    description: 'Modern React component library',
+    name: 'WikiTales',
+    description: 'A design interface for creating and publishing documentation',
     features: {
         search: true,
         darkMode: true,
@@ -162,7 +162,7 @@ export const SHARED_NAV_CLASSES = {
 
 ### Firebase Hosting
 
-The Ascent app is deployed to Firebase Hosting alongside Storybook:
+The Ascent app is deployed to Firebase Hosting alongside Storybook. Configure the new WikiTales site and staging domains in Firebase before deploying:
 
 ```bash
 # Deploy to staging
@@ -172,10 +172,7 @@ npm run deploy:dev
 npm run deploy:prod
 ```
 
-**Live URLs:**
-
-- **Production**: [https://blend.juspay.design](https://blend.juspay.design)
-- **Staging**: [https://blend-staging.web.app](https://blend-staging.web.app)
+Set `NEXT_PUBLIC_APP_URL` to the canonical WikiTales documentation domain for deployment.
 
 ### Manual Build
 
@@ -242,10 +239,10 @@ The site includes automatic search functionality:
 
 ## 🔗 Links
 
-- **Live Site**: [Blend Design System](https://blend.juspay.in)
-- **Storybook**: [Component Library](https://blend.juspay.design/storybook)
-- **GitHub**: [Source Code](https://github.com/juspay/blend-design-system)
+- **Documentation**: `/docs`
+- **Storybook**: `/storybook`
+- **Source Code**: https://github.com/kmshdev/atelier-agent
 
 ---
 
-**Built with ❤️ by the Juspay Team**
+**Built with ❤️ by the WikiTales contributors**

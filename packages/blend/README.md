@@ -1,6 +1,6 @@
 # Blend Design System
 
-A comprehensive React component library and design system by Juspay, built with TypeScript and styled-components.
+A comprehensive React component library and design system used by WikiTales, built with TypeScript and styled-components.
 
 [![npm version](https://badge.fury.io/js/@juspay%2Fblend-design-system.svg)](https://badge.fury.io/js/@juspay%2Fblend-design-system)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -167,7 +167,7 @@ We welcome contributions! Please see our [Contributing Guide](https://github.com
 
 ## 📄 License
 
-MIT © [Juspay Technologies](https://juspay.in)
+MIT © WikiTales contributors
 
 ## 🔗 Links
 
@@ -178,4 +178,4 @@ MIT © [Juspay Technologies](https://juspay.in)
 
 ---
 
-Built with ❤️ by the Juspay Design Team
+Built with ❤️ by the WikiTales contributors

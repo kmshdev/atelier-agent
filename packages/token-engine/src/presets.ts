@@ -4,7 +4,7 @@
  * Ready-to-use brand configurations for common use cases.
  * Used by the CLI `brand --preset` command and the dashboard preset selector.
  *
- * The default preset is "blend" (Juspay Blend Design System).
+ * The default preset is "blend" (legacy design-system defaults).
  * Users can create their own custom presets via the Token Studio dashboard.
  */
 
