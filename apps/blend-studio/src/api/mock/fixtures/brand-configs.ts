@@ -1,8 +1,8 @@
 import type { BrandConfig } from '@juspay/blend-design-system/tokens'
 
-export const JuspayDefaultConfig: BrandConfig = {
-    brandId: 'juspay-default',
-    name: 'Juspay Default',
+export const WikiTalesDefaultConfig: BrandConfig = {
+    brandId: 'wikitales-default',
+    name: 'WikiTales Default',
     version: '2.1.0',
     colors: {
         primary: {

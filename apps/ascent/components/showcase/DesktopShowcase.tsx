@@ -545,7 +545,6 @@ export function DesktopShowcase({
                                     width: CARD_WIDTH,
                                     height: CARD_HEIGHT,
                                 }}
-                                animatedLogo
                             />
                         )}
 

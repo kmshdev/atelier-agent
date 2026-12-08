@@ -1,13 +1,13 @@
 # AGENTS.md
 
-Blend is Juspay's React design system, published as `@juspay/blend-design-system` from a pnpm + Turborepo monorepo.
+WikiTales is a documentation design interface built from this pnpm + Turborepo monorepo's existing React design-system implementation.
 
 ## Essential commands
 
 - Package manager: `pnpm@10.21.0`.
-- Build the Blend library and run its build gates: `pnpm build:blend`.
+- Build the UI library and run its build gates: `pnpm build:blend`.
 - Check library import cycles: `pnpm check:circular`.
-- Run the Blend test suite once: `pnpm test:blend:run`.
+- Run the UI library test suite once: `pnpm test:blend:run`.
 - Check formatting and lint: `pnpm format:check` and `pnpm lint`.
 
 Read only the topic guide relevant to your task:

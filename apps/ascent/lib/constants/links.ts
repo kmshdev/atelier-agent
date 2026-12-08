@@ -2,11 +2,9 @@
  * External links used across the application
  */
 export const EXTERNAL_LINKS = {
-    github: 'https://github.com/juspay/blend-design-system',
+    github: 'https://github.com/kmshdev/atelier-agent',
+    storybook: '/storybook',
     figma: 'https://www.figma.com/design/fHb0XUhWXZErq97C6N9uG3/Blend-Design-System',
-    storybook: 'https://blend.juspay.design/storybook',
-    privacyPolicy: 'https://juspay.io/privacy-policy',
-    termsOfService: 'https://juspay.io/terms',
     // GitHub video: 'https://github.com/user-attachments/assets/VIDEO_ID'
     // Local video: Place your video file in public/videos/ and use path like '/videos/launch-video.mp4'
     // YouTube: 'https://www.youtube.com/watch?v=VIDEO_ID'
@@ -40,7 +38,7 @@ export const HEADER_NAV_LINKS = [
     },
     { label: 'Blogs', href: ROUTES.blog, external: false, active: true },
     { label: 'Showcase', href: ROUTES.showcase, external: false },
-    { label: 'Storybook', href: EXTERNAL_LINKS.storybook, external: true },
+    { label: 'Storybook', href: EXTERNAL_LINKS.storybook, external: false },
 ] as const
 
 /**
