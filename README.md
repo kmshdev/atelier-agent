@@ -20,7 +20,7 @@ This pnpm + Turborepo monorepo contains:
 - Install dependencies: `pnpm install`
 - Start workspace development servers: `pnpm dev`
 - Start the documentation site: `pnpm ascent:dev`
-- Start Storybook: `pnpm storybook`
+- Start Storybook: `pnpm --filter storybook dev`
 - Build the component library: `pnpm build:blend`
 - Run the component test suite: `pnpm test:blend:run`
 - Check formatting and lint: `pnpm format:check` and `pnpm lint`

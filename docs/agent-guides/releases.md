@@ -4,8 +4,8 @@ The documented branch flow is `feature branch → dev → staging → main`. CI 
 
 Releases are manual:
 
-1. From `staging`, confirm `create-beta-release` and `publish-npm` to publish the beta dist-tag.
-2. From `main`, confirm `promote-to-stable` and `publish-npm` to publish the latest dist-tag.
+1. Run `create-beta-release` from `staging`, merge its version PR into `dev`, then merge `dev` into `staging`. Run `publish-npm` from `staging` to publish the beta dist-tag.
+2. After testing the beta, run `promote-to-stable` from `staging` and merge its version PR into `main`. Run `publish-npm` from `main` to publish the latest dist-tag.
 
 `publish-npm.yml` uses npm Trusted Publishing (OIDC). Its filename is registered with npm; renaming it can break publishing. See `docs/RELEASE_WORKFLOW.md` for the operational details.
 

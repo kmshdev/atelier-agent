@@ -33,7 +33,7 @@ The four Vite library entries map to package exports:
 - Do not import `lib/main.ts` from inside `lib/`.
 - `pnpm build:blend` runs lint, the Vite build, and the distribution checks.
 - `scripts/check-circular.mjs` rejects import cycles beyond its explicit allowlist. Prefer leaf type modules and concrete imports over barrels to avoid cycles.
-- `scripts/check-i18n.mjs` checks user-visible component strings and locale-aware formatting during build. See RFC 0008 for message catalogs; `pnpm i18n:audit <dir>` lists candidates.
+- `scripts/check-i18n.mjs` checks user-visible component strings and locale-aware formatting during build. See RFC 0008 for message catalogs; `pnpm --filter @juspay/blend-design-system i18n:audit <dir>` lists candidates, with directory arguments relative to `packages/blend`.
 - `scripts/check-dist.mjs` checks emitted package types, output collisions, and compound component statics.
 
 For React Native changes, consult `apps/native-site/README.md` for device/simulator verification. `react-native-web` does not faithfully model native clipping, line height, overflow, or `flexShrink`.
